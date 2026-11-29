@@ -1,0 +1,208 @@
+body{
+    /* background: linear-gradient(to bottom, #f6e4e4,#e4cece); */
+    background-color: rgb(240, 203, 197);
+    min-height: 100vh;
+    color:rgb(142, 66, 66);
+
+}
+.top-menu{
+    background-color: white;
+    border-radius: 30px;
+}
+.logo{
+    color:#681629;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+}
+.menu-link{
+    color:#753b48;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+.menu-link:hover{
+    background-color: #f6d3da;
+}
+.active-link{
+    background-color: #f9dce2;
+}
+.hero{
+    width: 100%;
+    height: 450px;
+    background-image: url(../img/123.PNG);
+    object-fit:cover;
+    border-radius: 30px;
+    
+}
+.hero-text{
+    color: #753b48;
+}
+.hero-small{
+    font-size: 16px;
+    font-weight: bold;
+}
+.hero-title{
+    font-size: 55px;
+    font-weight: bold;
+}
+.hero-description{
+    font-size: 20px;
+    margin-top: 20px;
+}
+.hero-btn{
+    background-color: #681629;
+    color: white;
+    border-radius: 30px;
+    padding: 12px 25px;
+    margin-top: 15px;
+}
+.hero-btn:hover{
+    background-color: #aa4c62;
+    color: white;
+
+}
+.love-section{
+    background-color: #efc9d2;
+}
+.love-section h2{
+    color: #681629;
+    font-size: 38px;
+    font-weight: bold;
+}
+.love-card{
+    background-color: #f8e7eb;
+}
+.love-icon{
+    font-size: 55px;
+    color: #753b48;
+    margin-bottom: 10px;
+}
+.love-card h3{
+    font-size: 24px;
+    color: #753b48;
+}
+.moments h2 {
+    color: #681629;
+
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.moment-img {
+    width: 33.33%;
+    height: 260px;
+
+    object-fit: cover;
+}
+.letter-section {
+    background-color: #f9dce2;
+}
+
+.letter-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.letter-section h2 {
+    color: #681629;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.letter-section p {
+    font-size: 20px;
+    color: #4b1020;
+}
+
+.letter-btn {
+    background-color: #bd4565;
+    color: white;
+
+    border-radius: 30px;
+
+    padding: 12px 30px;
+
+    font-size: 18px;
+}
+
+.letter-btn:hover {
+    background-color: #9f3653;
+    color: white;
+}
+.greeting-block {
+    background-color: #fff0f3;
+    color: #681629;
+
+    border: 2px solid #f3c5cf;
+}
+
+.greeting-block h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.greeting-block p {
+    font-size: 18px;
+}
+.letter-content {
+    background-color: #fff6f6;
+    color: #681629;
+}
+
+.letter-content h3 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.letter-content p {
+    font-size: 18px;
+}
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+/* Телефоны — до 768px */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding: 60px 20px;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 24px;
+  }
+  .hero-button {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 14px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+  .hero-button {
+    font-size: 0.95rem;
+  }
+}
